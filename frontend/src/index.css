@@ -1,0 +1,101 @@
+h1 {
+  font-size: 64px;
+  color: white;
+  font-weight: 400;
+}
+
+h2 {
+  font-size: 40px;
+  color: white;
+  text-align: left;
+}
+p{
+  color: white;
+}
+
+.tasksContainer {
+  width: 500px;
+  margin: 0px auto;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  
+}
+
+
+form {
+  display: flex;
+  flex-direction: row;
+  border-radius: 8px;
+  background: #362F69;
+  width: 500px;
+  margin: 0px auto;
+
+}
+
+form input {
+  border: none;
+  stroke: none;
+  outline: none;
+  background-color: #362F69;
+  flex: 1;
+  color: white;
+  padding: 0px 32px;
+  border-radius: 8px;
+  
+}
+
+form button {
+  cursor: pointer;
+  background: #2f295c;
+  border: none;
+  stroke: none;
+  outline: none;
+  padding: 0px 16px;
+  border-radius: 8px;
+  flex: 0;
+  padding: 24px 32px;
+}
+
+.tasksContainer {
+
+  background-color: inherit;
+  padding: 1rem;
+  margin: auto;
+
+}
+
+.task {
+  margin: auto;
+  width: 500px;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem;
+  background: #362F69;
+  position: relative;
+
+}
+
+.task p {
+  font-size: 16px;
+  color: white;
+}
+
+
+.close {
+  position: absolute;
+  font-size: 24px;
+  top: -4px;
+  right: 10px;
+  cursor: pointer;
+}
+
+.checkbox {
+  accent-color: #2f295c;
+  font-size: 24px;
+  height: 20px;
+  width: 20px;
+}

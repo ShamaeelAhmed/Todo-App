@@ -1,0 +1,21 @@
+# --- Python / Flask ---
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+instance/
+*.db
+venv/
+.env
+
+# --- Node / React ---
+node_modules/
+dist/
+build/
+.vite/
+
+# --- OS / Editor ---
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
